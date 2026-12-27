@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Architecture diagram of LLM-Guided Role Assignment and Coordination in MARL">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#224b8d"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="400" height="300" fill="#ffffff"/>
+  <!-- Subtle header label -->
+  <text x="200" y="24" text-anchor="middle" fill="#70777d" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">LLM-GUIDED ROLE ASSIGNMENT (PAKDD)</text>
+
+  <!-- Top block: LLM Online Semantic Teacher -->
+  <rect x="44" y="38" width="312" height="58" rx="8" fill="#eef3fa" stroke="#224b8d" stroke-width="1.4"/>
+  <text x="200" y="60" text-anchor="middle" fill="#224b8d" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="12.5" font-weight="700">LLM Online Semantic Teacher</text>
+  <text x="200" y="79" text-anchor="middle" fill="#494e52" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="10.5">High-Level Role Guidance &amp; Natural Language Explanation</text>
+
+  <!-- Arrows down from LLM Teacher -->
+  <line x1="126" y1="96" x2="126" y2="124" stroke="#224b8d" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="274" y1="96" x2="274" y2="124" stroke="#224b8d" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+  <!-- Middle left: Adaptive Role Router -->
+  <rect x="34" y="128" width="154" height="56" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="111" y="151" text-anchor="middle" fill="#1e293b" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="11.5" font-weight="700">Adaptive Role Router</text>
+  <text x="111" y="169" text-anchor="middle" fill="#64748b" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="10">Dynamic Sub-Task Allocation</text>
+
+  <!-- Middle right: Contrastive Semantic Alignment -->
+  <rect x="212" y="128" width="154" height="56" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="289" y="151" text-anchor="middle" fill="#1e293b" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="11.5" font-weight="700">Contrastive Alignment</text>
+  <text x="289" y="169" text-anchor="middle" fill="#64748b" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="10">Semantic Knowledge Distillation</text>
+
+  <!-- Horizontal link between middle modules -->
+  <line x1="188" y1="156" x2="209" y2="156" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 2" marker-end="url(#arrow-muted)"/>
+
+  <!-- Arrows down to Decentralized Policy -->
+  <line x1="111" y1="184" x2="152" y2="212" stroke="#224b8d" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="289" y1="184" x2="248" y2="212" stroke="#224b8d" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+  <!-- Bottom block: Decentralized Policies -->
+  <rect x="44" y="216" width="312" height="44" rx="7" fill="#f4f7fb" stroke="#224b8d" stroke-width="1.2"/>
+  <text x="200" y="236" text-anchor="middle" fill="#224b8d" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="12" font-weight="700">Decentralized Multi-Agent Policies (CTDE)</text>
+  <text x="200" y="251" text-anchor="middle" fill="#494e52" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="9.8">Sparse Rewards &amp; High-Coordination Tasks</text>
+
+  <!-- Benchmark pills -->
+  <rect x="92" y="270" width="56" height="19" rx="9.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="120" y="283" text-anchor="middle" fill="#475569" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="9.5" font-weight="700">LBF</text>
+  <rect x="166" y="270" width="68" height="19" rx="9.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="200" y="283" text-anchor="middle" fill="#475569" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="9.5" font-weight="700">RWARE</text>
+  <rect x="252" y="270" width="56" height="19" rx="9.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="280" y="283" text-anchor="middle" fill="#475569" font-family="Trebuchet MS, Helvetica, sans-serif" font-size="9.5" font-weight="700">SMAC</text>
+</svg>
