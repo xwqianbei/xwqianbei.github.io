@@ -8,7 +8,7 @@
   <title>熊伟 (Wei Xiong) — 个人主页 / Personal Homepage</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" as="image" href="assets/portrait.jpg">
-  <link rel="stylesheet" href="styles.css?v=20261228-4">
+  <link rel="stylesheet" href="styles.css?v=20261228-5">
   <script>
     (function () {
       try {
@@ -42,7 +42,6 @@
         <a href="#education"><span class="t-zh" lang="zh-CN">教育</span><span class="t-en" lang="en">Education</span></a>
         <a href="#experience"><span class="t-zh" lang="zh-CN">经历</span><span class="t-en" lang="en">Experience</span></a>
         <a href="#publications"><span class="t-zh" lang="zh-CN">论文</span><span class="t-en" lang="en">Publications</span></a>
-        <a href="#interests"><span class="t-zh" lang="zh-CN">兴趣</span><span class="t-en" lang="en">Interests</span></a>
       </nav>
       <div class="lang-switch" role="group" aria-label="Language display mode">
         <button type="button" class="lang-btn" data-lang-btn="bi" aria-pressed="true">双语</button>
@@ -368,138 +367,6 @@
             </li>
           </ul>
         </section>
-
-        <!-- INTERESTS & AFTER HOURS (RELAXED EDITORIAL BENTO + VINYL) -->
-        <section class="section" id="interests">
-          <h2>
-            <span class="section-icon" aria-hidden="true">🎧</span>
-            <span class="t-zh" lang="zh-CN">生活与兴趣</span><span class="t-en bi-sep" lang="en">After Hours</span>
-          </h2>
-
-          <div class="bento-life">
-            <!-- Hero Card: NetEase Vinyl Turntable -->
-            <div class="bento-card bento-vinyl is-playing" id="vinylStage" style="--vinyl-accent:#e0315a;--vinyl-accent-2:#6c5ce7;--vinyl-glow:rgba(224,49,90,0.28);--vinyl-glow-2:rgba(108,92,231,0.22);">
-              <div class="report-stars" aria-hidden="true"></div>
-              <div class="report-aura" aria-hidden="true"></div>
-
-              <div class="vinyl-deck">
-                <div class="turntable-wrap">
-                  <span class="orbit-ring orbit-ring-outer" aria-hidden="true"></span>
-                  <div class="tonearm" aria-hidden="true">
-                    <span class="tonearm-pivot"></span>
-                    <span class="tonearm-rod"></span>
-                    <span class="tonearm-head"></span>
-                  </div>
-                  <button type="button" class="vinyl-disc-btn" id="vinylToggleBtn" aria-label="Toggle vinyl spin" aria-pressed="true">
-                    <span class="vinyl-disc">
-                      <span class="vinyl-sheen"></span>
-                      <span class="vinyl-label">
-                        <span class="vinyl-label-monogram" id="vinylMonogram">JAY</span>
-                        <span class="vinyl-label-sub" id="vinylLabelSub">七里香</span>
-                        <span class="vinyl-spindle"></span>
-                      </span>
-                    </span>
-                  </button>
-                </div>
-
-                <div class="vinyl-meta">
-                  <div class="report-stat-strip">
-                    <span class="stat-pill">
-                      <span class="vinyl-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-                      <strong class="stat-num">3,782</strong>
-                      <span class="t-zh" lang="zh-CN">首听歌足迹</span><span class="t-en bi-sep" lang="en">Songs Played</span>
-                    </span>
-                    <span class="stat-pill" id="vinylGenre">R&amp;B · HIP-HOP · FOLK</span>
-                  </div>
-                  <h3 class="vinyl-artist" id="vinylArtist">周杰伦 · Jay Chou</h3>
-                  <p class="vinyl-tracks" id="vinylTracks">飘移 · 七里香 · 晴天 · 我落泪情绪零碎 · 以父之名 · 夜的第七章</p>
-
-                  <div class="vinyl-controls">
-                    <button type="button" class="vinyl-play-btn" id="vinylPlayBtn" aria-pressed="true">
-                      <span class="vinyl-play-dot" aria-hidden="true"></span>
-                      <span id="vinylPlayLabel"><span class="t-zh" lang="zh-CN">旋转中</span><span class="t-en bi-sep" lang="en">Spinning</span></span>
-                    </button>
-                    <a class="vinyl-netease-btn" href="https://music.163.com/playlist?id=12970794766" target="_blank" rel="noopener noreferrer">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                      <span><span class="t-zh" lang="zh-CN">网易云歌单</span><span class="t-en bi-sep" lang="en">Playlist</span></span>
-                    </a>
-                    <a class="vinyl-ghost-link" href="https://y.music.163.com/m/user?id=129041224" target="_blank" rel="noopener noreferrer">
-                      <span class="t-zh" lang="zh-CN">米兰-小铁酱 ↗</span><span class="t-en bi-sep" lang="en">NetEase ↗</span>
-                    </a>
-                  </div>
-
-                  <div class="vinyl-selector" role="group" aria-label="Select artist record">
-                    <button type="button" class="record-chip is-selected" data-record="jay" aria-pressed="true">周杰伦</button>
-                    <button type="button" class="record-chip" data-record="khalil" aria-pressed="false">方大同</button>
-                    <button type="button" class="record-chip" data-record="david" aria-pressed="false">陶喆</button>
-                    <button type="button" class="record-chip" data-record="leehom" aria-pressed="false">王力宏</button>
-                    <button type="button" class="record-chip" data-record="ronghao" aria-pressed="false">李荣浩</button>
-                    <button type="button" class="record-chip" data-record="jj" aria-pressed="false">林俊杰</button>
-                    <button type="button" class="record-chip" data-record="eason" aria-pressed="false">陈奕迅</button>
-                    <button type="button" class="record-chip" data-record="cuihua" aria-pressed="false">翠花不太脆</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Two Tactile Editorial Cards Side-by-Side -->
-            <div class="bento-row">
-              <!-- Cinema & Anime Ticket Card -->
-              <div class="bento-card bento-cinema">
-                <div class="bento-card-head">
-                  <span class="bento-kicker">CINEMA · SERIES · ANIME</span>
-                  <h3><span class="t-zh" lang="zh-CN">光影与追番</span><span class="t-en bi-sep" lang="en">On Screen</span></h3>
-                </div>
-                <div class="ticket-cloud">
-                  <span class="ticket-pill ticket-film">星际穿越</span>
-                  <span class="ticket-pill ticket-film">教父</span>
-                  <span class="ticket-pill ticket-film">飞驰人生</span>
-                  <span class="ticket-pill ticket-film">夏洛特烦恼</span>
-                  <span class="ticket-pill ticket-series">请回答 1988</span>
-                  <span class="ticket-pill ticket-series">隐秘的角落</span>
-                  <span class="ticket-pill ticket-series">去有风的地方</span>
-                  <span class="ticket-pill ticket-series">一起同过窗</span>
-                  <span class="ticket-pill ticket-series">无耻之徒</span>
-                  <span class="ticket-pill ticket-series">权力的游戏</span>
-                  <span class="ticket-pill ticket-anime">孤独摇滚</span>
-                  <span class="ticket-pill ticket-anime">凡人修仙传</span>
-                  <span class="ticket-pill ticket-anime">剑来</span>
-                </div>
-              </div>
-
-              <!-- Interactive Nightstand Bookshelf Card -->
-              <div class="bento-card bento-books">
-                <div class="bento-card-head">
-                  <span class="bento-kicker">NIGHTSTAND SHELF</span>
-                  <h3><span class="t-zh" lang="zh-CN">枕边书架</span><span class="t-en bi-sep" lang="en">Bookshelf</span></h3>
-                </div>
-                <div class="spine-shelf">
-                  <div class="book-spine" style="--book-bg:#9b2c2c;--book-h:108px"><span>月亮与六便士</span></div>
-                  <div class="book-spine" style="--book-bg:#2c5282;--book-h:96px"><span>刀锋 · 面纱</span></div>
-                  <div class="book-spine" style="--book-bg:#2f684e;--book-h:112px"><span>在细雨中呼喊</span></div>
-                  <div class="book-spine" style="--book-bg:#b7791f;--book-h:92px"><span>长安的荔枝</span></div>
-                  <div class="book-spine" style="--book-bg:#4a3f78;--book-h:114px"><span>白夜行</span></div>
-                  <div class="book-spine" style="--book-bg:#285e61;--book-h:102px"><span>嫌疑人X的献身</span></div>
-                  <div class="book-spine" style="--book-bg:#8b3a62;--book-h:98px"><span>解忧杂货店</span></div>
-                  <div class="book-spine" style="--book-bg:#4a5568;--book-h:104px"><span>绝叫</span></div>
-                </div>
-                <div class="shelf-ledge" aria-hidden="true"></div>
-              </div>
-            </div>
-
-            <!-- Breezy Offline / Weekend Strip -->
-            <div class="bento-card bento-offline">
-              <span class="offline-title"><span class="t-zh" lang="zh-CN">代码之外</span><span class="t-en bi-sep" lang="en">Offline</span></span>
-              <div class="offline-tags">
-                <span>🚲 <span class="t-zh" lang="zh-CN">骑行</span><span class="t-en bi-sep" lang="en">Cycling</span></span>
-                <span>🎱 <span class="t-zh" lang="zh-CN">打台球</span><span class="t-en bi-sep" lang="en">Billiards</span></span>
-                <span>🎮 <span class="t-zh" lang="zh-CN">LOL 大乱斗</span><span class="t-en bi-sep" lang="en">LoL ARAM</span></span>
-                <span>♟️ <span class="t-zh" lang="zh-CN">金铲铲之战</span><span class="t-en bi-sep" lang="en">TFT</span></span>
-                <span>⚔️ <span class="t-zh" lang="zh-CN">王者荣耀</span><span class="t-en bi-sep" lang="en">Honor of Kings</span></span>
-              </div>
-            </div>
-          </div>
-        </section>
       </div>
     </div>
   </main>
@@ -511,6 +378,6 @@
     <span>© 2026 Wei Xiong (<span lang="zh-CN">熊伟</span>)</span>
   </footer>
 
-  <script src="script.js?v=20261228-4" defer></script>
+  <script src="script.js?v=20261228-5" defer></script>
 </body>
 </html>
