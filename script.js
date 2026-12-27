@@ -1,58 +1,30 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "xw-lang-mode";
-  const VALID_MODES = new Set(["bi", "zh", "en"]);
+  const VALID_MODES = new Set(["en", "zh", "bi"]);
   const TITLES = {
-    bi: "熊伟 (Wei Xiong) — 个人主页 / Personal Homepage",
+    en: "Wei Xiong (熊伟) — Personal Homepage",
     zh: "熊伟 (Wei Xiong) — 个人主页",
-    en: "Wei Xiong (熊伟) — Personal Homepage"
+    bi: "熊伟 (Wei Xiong) — 个人主页 / Personal Homepage"
   };
 
   const root = document.documentElement;
-  const langButtons = Array.from(document.querySelectorAll("[data-lang-btn]"));
   const topnav = document.getElementById("topnav");
   const navLinks = Array.from(document.querySelectorAll('.topnav nav a[href^="#"]'));
   const sections = navLinks
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
 
-  function applyLanguageMode(mode, persist) {
-    const normalized = VALID_MODES.has(mode) ? mode : "bi";
-    root.setAttribute("data-lang-mode", normalized);
-    root.setAttribute("lang", normalized === "en" ? "en" : "zh-CN");
-    document.title = TITLES[normalized];
+  // URL-only language mode (?lang=en|zh|bi), defaulting to English
+  let mode = "en";
+  try {
+    const q = new URLSearchParams(window.location.search).get("lang");
+    if (VALID_MODES.has(q)) mode = q;
+  } catch (e) {}
 
-    langButtons.forEach((btn) => {
-      const isActive = btn.getAttribute("data-lang-btn") === normalized;
-      btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-    });
-
-    if (persist) {
-      try {
-        window.localStorage.setItem(STORAGE_KEY, normalized);
-      } catch (e) {
-        // Ignore storage restrictions
-      }
-      try {
-        const url = new URL(window.location.href);
-        url.searchParams.set("lang", normalized);
-        window.history.replaceState(null, "", url.toString());
-      } catch (e) {
-        // Ignore history restrictions on file:// URLs
-      }
-    }
-  }
-
-  // Sync button pressed state with initial attribute applied in <head>
-  const initialMode = root.getAttribute("data-lang-mode") || "bi";
-  applyLanguageMode(initialMode, false);
-
-  langButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      applyLanguageMode(btn.getAttribute("data-lang-btn"), true);
-    });
-  });
+  root.setAttribute("data-lang-mode", mode);
+  root.setAttribute("lang", mode === "en" ? "en" : "zh-CN");
+  document.title = TITLES[mode];
 
   // Sticky topbar shadow state
   function syncScrollShadow() {

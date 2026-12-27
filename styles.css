@@ -197,43 +197,6 @@ html[data-lang-mode="bi"] .news-list .b-en {
   font-weight: 700;
 }
 
-.lang-switch {
-  margin-left: auto;
-  display: inline-flex;
-  align-items: center;
-  padding: 2px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--surface);
-  flex-shrink: 0;
-}
-
-.lang-btn {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: var(--muted);
-  font-family: inherit;
-  font-size: 0.78rem;
-  font-weight: 600;
-  line-height: 1.4;
-  padding: 4px 10px;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-
-.lang-btn:hover {
-  color: var(--ink);
-}
-
-html[data-lang-mode="bi"] .lang-btn[data-lang-btn="bi"],
-html[data-lang-mode="zh"] .lang-btn[data-lang-btn="zh"],
-html[data-lang-mode="en"] .lang-btn[data-lang-btn="en"] {
-  background: var(--accent);
-  color: #ffffff;
-}
-
 /* ==========================================================================
    Main Two-Column Academic Grid
    ========================================================================== */
@@ -774,11 +737,6 @@ footer {
 
   .site-title {
     font-size: 0.94rem;
-  }
-
-  .lang-btn {
-    padding: 3px 8px;
-    font-size: 0.75rem;
   }
 
   .topnav nav {

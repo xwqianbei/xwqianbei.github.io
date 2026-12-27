@@ -1,25 +1,19 @@
 <!doctype html>
-<html lang="zh-CN" data-lang-mode="bi">
+<html lang="en" data-lang-mode="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="熊伟 (Wei Xiong) 个人主页：生成式推荐、大语言模型预训练与后训练、AI 搜索智能体与多智能体强化学习。">
+  <meta name="description" content="Wei Xiong (熊伟) — Recommendation Algorithm Engineer at JD Retail, M.S. from UCAS (ISCAS). Generative Recommendation, LLMs, AI Search Agents, and MARL.">
   <meta name="author" content="Wei Xiong (熊伟)">
-  <title>熊伟 (Wei Xiong) — 个人主页 / Personal Homepage</title>
+  <title>Wei Xiong (熊伟) — Personal Homepage</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" as="image" href="assets/portrait.jpg">
-  <link rel="stylesheet" href="styles.css?v=20261228-5">
+  <link rel="stylesheet" href="styles.css?v=20261228-6">
   <script>
     (function () {
       try {
-        var params = new URLSearchParams(window.location.search);
-        var q = params.get("lang");
-        var saved = window.localStorage.getItem("xw-lang-mode");
-        var mode = (q === "zh" || q === "en" || q === "bi")
-          ? q
-          : (saved === "zh" || saved === "en" || saved === "bi")
-            ? saved
-            : "bi";
+        var q = new URLSearchParams(window.location.search).get("lang");
+        var mode = (q === "zh" || q === "en" || q === "bi") ? q : "en";
         document.documentElement.setAttribute("data-lang-mode", mode);
         document.documentElement.setAttribute("lang", mode === "en" ? "en" : "zh-CN");
       } catch (e) {}
@@ -43,11 +37,6 @@
         <a href="#experience"><span class="t-zh" lang="zh-CN">经历</span><span class="t-en" lang="en">Experience</span></a>
         <a href="#publications"><span class="t-zh" lang="zh-CN">论文</span><span class="t-en" lang="en">Publications</span></a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language display mode">
-        <button type="button" class="lang-btn" data-lang-btn="bi" aria-pressed="true">双语</button>
-        <button type="button" class="lang-btn" data-lang-btn="zh" aria-pressed="false">中文</button>
-        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
-      </div>
     </div>
   </header>
 
@@ -378,6 +367,6 @@
     <span>© 2026 Wei Xiong (<span lang="zh-CN">熊伟</span>)</span>
   </footer>
 
-  <script src="script.js?v=20261228-5" defer></script>
+  <script src="script.js?v=20261228-6" defer></script>
 </body>
 </html>
