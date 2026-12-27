@@ -235,8 +235,8 @@
       if (playBtn) playBtn.setAttribute("aria-pressed", String(isPlaying));
       if (playLabel) {
         playLabel.innerHTML = isPlaying
-          ? '<span class="t-zh" lang="zh-CN">旋转中 · 暂停</span><span class="t-en bi-sep" lang="en">Spinning · Pause</span>'
-          : '<span class="t-zh" lang="zh-CN">已暂停 · 播放</span><span class="t-en bi-sep" lang="en">Paused · Spin</span>';
+          ? '<span class="t-zh" lang="zh-CN">旋转中</span><span class="t-en bi-sep" lang="en">Spinning</span>'
+          : '<span class="t-zh" lang="zh-CN">已暂停</span><span class="t-en bi-sep" lang="en">Paused</span>';
       }
     }
 
